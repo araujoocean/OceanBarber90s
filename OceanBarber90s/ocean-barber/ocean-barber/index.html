@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Ocean Barber 90s — Seu estilo, nossa assinatura.</title>
+<meta name="claude:search" content="Site da barbearia Ocean Barber 90s em Itumbiara, GO, com visual retrô de cartaz antigo em creme, azul-marinho e vermelho. Mostra serviços, preços, planos mensais, galeria de cortes, o barbeiro Adrian Araújo e contato. Permite agendar por WhatsApp ou por um formulário de agendamento online. Parecido com cartazes de barbearia clássica e desenhos rubber hose.">
+<link rel="icon" href="images/logo/logo-ocean-barber.png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Anton&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio"><img src="images/logo/logo-ocean-barber.png" alt="Logo Ocean Barber 90s"><span>OCEAN BARBER 90s</span></a>
+<button class="menu" id="menuBtn" aria-expanded="false" aria-controls="menuList">MENU</button>
+<nav aria-label="Principal"><ul id="menuList">
+<li><a href="#sobre">Sobre</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#planos">Planos</a></li><li><a href="#galeria">Galeria</a></li><li><a href="#profissional">Barbeiro</a></li><li><a href="#agendar">Agendar</a></li><li><a href="#contato">Contato</a></li></ul></nav>
+</div></header>
+
+<main>
+<section class="hero" id="inicio"><div class="wrap">
+<div>
+<p class="tag slant">Chegou a hora de mudar o visual!</p>
+<h1 class="title">SEU ESTILO. NOSSA ASSINATURA.</h1>
+<p class="lead">Uma experiência de cuidado, estilo e personalidade. Seu visual merece atenção aos detalhes.</p>
+<div class="cta"><a class="btn" href="#agendar">Agendar horário</a><a class="btn alt" href="#servicos">Conhecer os serviços</a></div>
+</div>
+<div class="poster">
+<span class="hours">Todos os dias • 08h às 21h</span>
+<img class="ph" src="images/galeria/corte-02.jpg" alt="Corte degradê finalizado pela Ocean Barber" data-photo="hero">
+<img class="logo" src="images/logo/logo-ocean-barber.png" alt="Mascote oficial da Ocean Barber 90s: uma máquina de cortar cabelo com coroa">
+</div></div></section>
+<div class="stripes" aria-hidden="true"></div>
+
+<section class="about" id="sobre"><div class="wrap">
+<div class="side"><img src="images/logo/logo-ocean-barber.png" alt="Mascote Ocean Barber 90s"><span class="sign">Estilo • Personalidade • Atitude</span></div>
+<div>
+<h2 class="title">SOBRE A OCEAN BARBER</h2>
+<p class="quote">Mais que uma barbearia. Uma história em construção.</p>
+<p>A Ocean Barber 90s nasceu de uma barbearia de bairro, com o propósito de crescer, evoluir e investir cada vez mais na qualidade dos nossos serviços.</p>
+<p>Acreditamos que um bom atendimento começa na humildade, no respeito e no carisma. Cada cliente é recebido com atenção, porque mais do que transformar visuais, queremos construir relações.</p>
+<p><b>Nossa essência permanece a mesma. Nossa vontade de evoluir não tem limites.</b></p>
+</div></div></section>
+
+<section class="band" id="servicos"><div class="wrap svc">
+<div>
+<h2 class="title">SERVIÇOS</h2>
+<div id="svcList"></div>
+<p style="margin-top:26px"><a class="btn alt" href="#agendar">Agendar agora</a></p>
+</div>
+<img src="images/galeria/corte-01.jpg" alt="Corte moderno com degradê e acabamento no contorno" loading="lazy">
+</div></section>
+
+<section id="planos"><div class="wrap">
+<h2 class="title">PLANOS EXCLUSIVOS</h2>
+<div class="plans" id="planList"></div>
+<ul class="terms"><li>Planos individuais e intransferíveis</li><li>Validade de 30 dias</li><li>Freestyle com adicional de R$ 5,00 por corte</li></ul>
+</div></section>
+
+<section class="band" id="galeria" style="padding-bottom:110px"><div class="wrap">
+<h2 class="title">GALERIA</h2>
+<p style="max-width:34em;margin:0 0 34px">Trabalhos feitos na cadeira da Ocean Barber. Toque numa foto para ampliar.</p>
+<div class="gal" id="gal"></div>
+</div></section>
+
+<section class="pro" id="profissional"><div class="wrap">
+<img src="images/profissional/adrian-araujo.jpg" alt="Adrian Araújo, barbeiro da Ocean Barber 90s" loading="lazy">
+<div>
+<h2 class="title">ADRIAN ARAÚJO</h2>
+<p class="slant" style="font-size:1.6rem;color:var(--red);margin:0 0 14px">Barbeiro da Ocean Barber 90s</p>
+<p>Adrian está à frente da cadeira da Ocean Barber, recebendo cada cliente com atenção, respeito e carisma. Para ele, cada corte é uma assinatura: um visual pensado para a personalidade de quem senta ali.</p>
+<p><a class="btn navy" id="proWa" href="#">Falar com o Adrian</a></p>
+</div></div></section>
+
+<section class="book" id="agendar"><div class="wrap">
+<h2 class="title">AGENDAR</h2>
+<div class="two">
+<div>
+<div class="opt"><h3>Pelo WhatsApp</h3><p style="margin:0 0 16px">Fale direto com a barbearia e combine seu horário.</p><a class="btn" id="bookWa" href="#">Chamar no WhatsApp</a></div>
+<div class="opt" style="margin:0"><h3>Pelo site</h3><p style="margin:0">Escolha serviço, dia e horário ao lado. Depois é só enviar a confirmação para a barbearia.</p></div>
+</div>
+<div class="wiz" id="wiz" aria-live="polite"></div>
+</div></div></section>
+
+<section id="contato"><div class="wrap">
+<h2 class="title">CONTATO</h2>
+<div class="info">
+<div>
+<dl>
+<dt>Endereço</dt><dd>Rua Araguari, 951<br>Itumbiara - GO</dd>
+<dt>Funcionamento</dt><dd>Todos os dias, incluindo domingos e feriados<br>Das 08h às 21h</dd>
+<dt>Pagamento</dt><dd>Pix e dinheiro</dd>
+<dt>WhatsApp</dt><dd>(64) 99956-0610</dd>
+<dt>Instagram</dt><dd><a href="https://instagram.com/oceanbarber90s" target="_blank" rel="noopener">@oceanbarber90s</a></dd>
+</dl>
+<div class="cta"><a class="btn" id="ctWa" href="#">WhatsApp</a><a class="btn alt" href="https://instagram.com/oceanbarber90s" target="_blank" rel="noopener">Instagram</a></div>
+</div>
+<div class="map"><div><b>Rua Araguari, 951</b><p style="margin:0 0 16px">Itumbiara - GO</p><a class="btn navy" style="font-size:1rem" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+Araguari+951+Itumbiara+GO">Abrir no Google Maps</a></div></div>
+</div></div></section>
+</main>
+<div class="stripes" aria-hidden="true"></div>
+<footer><span class="slant">Seu estilo, nossa assinatura.</span><br>© Ocean Barber 90s • Rua Araguari, 951 • Itumbiara - GO</footer>
+
+<div class="lb" id="lb" role="dialog" aria-label="Foto ampliada"><button class="btn alt" id="lbClose">Fechar</button><img id="lbImg" alt=""></div>
+
+<script src="js/data.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>
